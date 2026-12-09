@@ -1,5 +1,7 @@
 # Savings evidence grader: one tool, built twice
 
+![tests](https://github.com/tommythanhdo/savings-evidence-grader/actions/workflows/tests.yml/badge.svg)
+
 A small pilot by Tommy Do (MSc Digital Innovation, UCD Smurfit), December 2026.
 
 I am not a software engineer. This was my first time building software with an AI tool. I built the same small tool twice to see what a non-engineer's rules add to an AI-coded build.
@@ -34,6 +36,12 @@ Version B cost me about 4.5 hours against 15 minutes for version A.
 ## Limits
 
 See `RESULTS.md`. In short: version A was never told my rules, an AI wrote the code and the tests, the times are estimates, and this is one person building one small tool once.
+
+## Automatic check
+
+Every change to this repository reruns the 25 tests on both builds (`.github/workflows/tests.yml`). The check passes only if version B passes all 25 and version A still fails exactly 10, so the table above cannot drift from the code.
+
+It was added on 9 December 2026, after the comparison was scored. Claude wrote the workflow at my request, and it arrived as a pull request with the check run on it.
 
 ## Run it
 
