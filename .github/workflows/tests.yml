@@ -1,0 +1,17 @@
+# Reruns the published comparison on every change.
+# Passes only if version B passes all 25 tests and version A still fails exactly 10.
+name: tests
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Version B passes all 25 tests
+        run: GRADER=version_b/savings_evidence_grader.py python3 -m unittest tests.test_grader
+      - name: Version A fails exactly 10, as published
+        run: |
+          GRADER=version_a/savings_evidence_grader.py python3 -m unittest tests.test_grader 2>&1 | tee a.txt || true
+          grep -q "FAILED (failures=10)" a.txt
