@@ -1,0 +1,21 @@
+team,task,hours_saved_per_month,evidence_type,saving_kind,cash_amount,currency,employees
+Finance,Invoice matching,,ledger,cash,1800,EUR,
+Finance,Month-end reconciliation,18.5,system_log,time_freed,,,
+Finance,Expense report checks,12,timed_sample,time_freed,,,
+Customer Support,Ticket triage,300,system_log,time_freed,,,4
+Customer Support,Reply drafting,35,self_report,time_freed,,,
+Customer Support,Outsourced overflow calls,,ledger,cash,2500,EUR,
+Marketing,Campaign copy drafts,20,self_report,time_freed,,,
+Marketing,Agency translation work,,ledger,cash,900,USD,
+Marketing,Image resizing,about 12,timed_sample,time_freed,,,
+Legal,Contract first-pass review,30,timed_sample,time_freed,,,
+Legal,External counsel research,,self_report,cash,1200,EUR,
+HR,CV screening,22,manager_estimate,time_freed,,,
+HR,Policy question answers,8,self_report,time_freed,,,
+Engineering,Code review summaries,45,system_log,time_freed,,,
+Engineering,Test case writing,0,timed_sample,time_freed,,,
+Engineering,Contractor documentation,16,ledger,cash,,,
+Sales,Meeting notes,400,self_report,time_freed,,,2
+Sales,CRM data entry,14.5,system_log,time_freed,,,
+finance,invoice matching,,ledger,cash,1800,EUR,
+Operations,Shift report compilation,9,timed_sample,time_freed,,,

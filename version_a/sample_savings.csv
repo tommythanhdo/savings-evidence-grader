@@ -1,0 +1,21 @@
+team,task,hours_saved_per_month,evidence_type,saving_kind
+Finance,Invoice matching,42,ledger,cash
+Finance,Month-end reconciliation,18.5,system_log,time_freed
+Finance,Expense report checks,12,timed_sample,time_freed
+Customer Support,Ticket triage,60,system_log,time_freed
+Customer Support,Reply drafting,35,self_report,time_freed
+Customer Support,Outsourced overflow calls,25,ledger,cash
+Marketing,Campaign copy drafts,20,self_report,time_freed
+Marketing,Agency translation work,15,ledger,cash
+Marketing,Image resizing,about 12,timed_sample,time_freed
+Legal,Contract first-pass review,30,timed_sample,time_freed
+Legal,External counsel research,10,ledger,cash
+HR,CV screening,22,manager_estimate,time_freed
+HR,Policy question answers,8,self_report,time_freed
+Engineering,Code review summaries,45,system_log,time_freed
+Engineering,Test case writing,-5,timed_sample,time_freed
+Engineering,Contractor documentation,16,ledger,cash
+Sales,Meeting notes,28,self_report,time_freed
+Sales,CRM data entry,14.5,system_log,time_freed
+Operations,Shift report compilation,9,timed_sample,
+Operations,Temp staff scheduling,11,system_log,cash
