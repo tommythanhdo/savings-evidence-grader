@@ -43,6 +43,10 @@ Every change to this repository reruns the 25 tests on both builds (`.github/wor
 
 It was added on 9 December 2026, after the comparison was scored. Claude wrote the workflow at my request, and it arrived as a pull request with the check run on it.
 
+## Further tests
+
+On 17 December 2026 eight more tests were added in `tests/test_edge_cases.py`. Claude wrote them at my request and I reviewed them in a pull request before merging. They check version B only and cover cases the first 25 did not: the exact limit for three employees (480 and 481 hours), three copies of one claim, a flagged self-report, a time-freed row carrying cash, two currencies, and the published sample file's totals. They sit in their own file so the 25-test comparison above stays as it was scored.
+
 ## Run it
 
 Python 3, nothing to install.
@@ -51,6 +55,7 @@ Python 3, nothing to install.
 python version_b/savings_evidence_grader.py version_b/sample_savings.csv
 GRADER=version_a/savings_evidence_grader.py python -m unittest tests.test_grader
 GRADER=version_b/savings_evidence_grader.py python -m unittest tests.test_grader
+GRADER=version_b/savings_evidence_grader.py python -m unittest tests.test_edge_cases
 ```
 
 All data is invented.
