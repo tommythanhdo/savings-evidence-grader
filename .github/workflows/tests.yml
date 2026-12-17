@@ -15,3 +15,5 @@ jobs:
         run: |
           GRADER=version_a/savings_evidence_grader.py python3 -m unittest tests.test_grader 2>&1 | tee a.txt || true
           grep -q "FAILED (failures=10)" a.txt
+      - name: Version B passes the 8 further edge-case tests
+        run: GRADER=version_b/savings_evidence_grader.py python3 -m unittest tests.test_edge_cases
